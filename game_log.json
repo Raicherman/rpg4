@@ -1,0 +1,5 @@
+[2026-12-06 14:18:00] [INFO] [USER] set_format json
+{"timestamp":"2026-12-06 14:18:08","level":"INFO","source":"USER","message":"build Barracks at 5,5"}
+{"timestamp":"2026-12-06 14:18:08","level":"INFO","source":"BASE","message":"Building Barracks started at (5,5)"}
+{"timestamp":"2026-12-06 14:18:17","level":"INFO","source":"USER","message":"research weapon_upgrade"}
+{"timestamp":"2026-12-06 14:18:17","level":"INFO","source":"BASE","message":"Research 'weapon_upgrade' upgraded to level 1"}
